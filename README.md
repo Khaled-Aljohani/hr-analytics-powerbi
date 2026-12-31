@@ -26,7 +26,7 @@ HR analytics dashboard in Power BI: data cleaning, data modeling and DAX
 - HR has the most Excellent performers (51); Cloud Tech has the fewest (30)
 
 ## Data Source
-[Messy Employee Dataset](https://www.kaggle.com/datasets/desolution01/messy-employee-dataset) on Kaggle, [MIT License](https://www.mit.edu/~amini/LICENSE.md). Synthetic data for practice.
+[Messy Employee Dataset](https://www.kaggle.com/datasets/desolution01/messy-employee-dataset) on Kaggle,
 
 ## Tools
 Power BI, Power Query, DAX
